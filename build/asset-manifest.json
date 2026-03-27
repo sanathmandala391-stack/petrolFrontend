@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.32a03a6f.css",
+    "main.js": "/static/js/main.671b8538.js",
+    "static/media/bunk-bg.png": "/static/media/bunk-bg.340fb800db215295d701.png",
+    "static/media/hp-logo.png": "/static/media/hp-logo.b1269000dd50005a4975.png",
+    "index.html": "/index.html",
+    "main.32a03a6f.css.map": "/static/css/main.32a03a6f.css.map",
+    "main.671b8538.js.map": "/static/js/main.671b8538.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32a03a6f.css",
+    "static/js/main.671b8538.js"
+  ]
+}
