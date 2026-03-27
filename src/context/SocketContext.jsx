@@ -27,7 +27,7 @@ export const SocketProvider = ({ children }) => {
     const token = localStorage.getItem('token');
     if (!token) return;
 
-    const socketUrl = 'http://localhost:5000';
+    const socketUrl = 'https://petrolbackend-2tr6.onrender.com';
     
     const newSocket = io(socketUrl, {
       auth: { token },
